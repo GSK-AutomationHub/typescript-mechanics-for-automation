@@ -1,0 +1,1 @@
+console.log("Welcome to World of TypeScript!")

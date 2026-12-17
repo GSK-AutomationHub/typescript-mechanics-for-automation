@@ -57,7 +57,11 @@ let num3: number = 8;
 if (num3 > 0) {
     if (num3 % 2 === 0) {
         console.log(`${num3} is positive and even.`);
+    } else {
+        console.log(`${num3} is positive but not even.`);
     }
+} else {
+    console.log(`${num3} is not positive.`);
 }
 
 // Program 8: Check if a character is an uppercase vowel
@@ -65,7 +69,11 @@ let ch2: string = 'A';
 if (ch2 >= 'A' && ch2 <= 'Z') {
     if (ch2 === 'A' || ch2 === 'E' || ch2 === 'I' || ch2 === 'O' || ch2 === 'U') {
         console.log(`${ch2} is an uppercase vowel.`);
+    } else {
+        console.log(`${ch2} is an uppercase consonant.`);
     }
+} else {
+    console.log(`${ch2} is not an uppercase letter.`);
 }
 
 // Program 9: Find the largest of three numbers
@@ -83,20 +91,22 @@ let num4: number = 50;
 if (num4 % 5 === 0) {
     if (num4 % 10 === 0) {
         console.log(`${num4} is a multiple of both 5 and 10.`);
+    } else {
+        console.log(`${num4} is a multiple of 5 but not of 10.`);
     }
+} else {
+    console.log(`${num4} is not a multiple of 5.`);
 }
 
 // Program 11: Check if a character is a vowel or consonant
 let ch3: string = 'E';
+ch3 = ch3.toLowerCase(); // Convert to lowercase for easier comparison
 if (ch3 === 'a' || ch3 === 'e' || ch3 === 'i' || ch3 === 'o' || ch3 === 'u') {
     console.log(`${ch3} is a vowel.`);
 } else {
-    if (ch3 === 'A' || ch3 === 'E' || ch3 === 'I' || ch3 === 'O' || ch3 === 'U') {
-        console.log(`${ch3} is a vowel.`);
-    } else {
-        console.log(`${ch3} is a consonant.`);
-    }
+    console.log(`${ch3} is a consonant.`);
 }
+
 
 // Program 12: Check if a number is divisible by both 2 and 3
 let num5: number = 12;
